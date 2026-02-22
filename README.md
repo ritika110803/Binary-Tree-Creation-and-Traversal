@@ -44,7 +44,9 @@ struct node {
 };
 
 struct node* create() {
+    
     int x;
+    
     struct node *newnode;
 
     printf("Enter data (-1 for no node): ");
